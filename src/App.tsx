@@ -38,10 +38,13 @@ function Dashboard() {
   return (
     <div className="min-h-screen bg-gray-900 text-white flex flex-col items-center justify-center p-6">
       <header className="mb-12 text-center">
-        <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400 mb-4">
-          TNPSC Study Dashboard
+        <h1 className="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-emerald-400 mb-6 tracking-tighter">
+          Master the Timeline
         </h1>
-        <p className="text-gray-400 text-lg">Select a unit to start your timeline-based revision.</p>
+        <div className="flex flex-col items-center gap-2">
+          <p className="text-xl text-gray-300 font-medium tracking-wide uppercase"> Revision Dashboard</p>
+          <div className="h-1 w-24 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full"></div>
+        </div>
       </header>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl w-full">
